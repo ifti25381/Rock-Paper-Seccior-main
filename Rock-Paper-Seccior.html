@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Rock Paper Scissors</p>
+    
+    <!-- Steps
+        When we Click the button:
+        1. Computer randomly selects a move
+        2. Compare the moves to get the result
+        3. Display the result in a popup
+    -->
+    <button onclick="
+    let computerMoveRock = Math.random();
+    if (computerMoveRock < 0.34) {
+        computerMove = 'rock';
+    } else if(computerMoveRock <= 0.67) {
+        computerMove = 'paper';
+    } else {
+        computerMove = 'scissors';
+    }
+    console.log(computerMove);
+    let resultRock = '';
+    if (computerMove === 'rock') {
+        resultRock = 'It\'s a tie!';
+    } else if (computerMove === 'paper') {
+        resultRock = 'You lose!';
+    } else {
+        resultRock = 'You win!';
+    }
+    alert(`You chose Rock. Computer chose ${computerMove}. ${resultRock}`);
+    ">Rock</button>
+
+    <button onclick="
+    let computerMovePaper = Math.random();
+    if (computerMovePaper < 0.34) {
+        computerMove = 'rock';
+    } else if(computerMovePaper <= 0.67) {
+        computerMove = 'paper';
+    } else {
+        computerMove = 'scissors';
+    }
+    console.log(computerMove);
+    let resultPaper = '';
+    if (computerMove === 'rock') {
+        resultPaper = 'You win!';
+    } else if (computerMove === 'paper') {
+        resultPaper = 'It\'s a tie!';
+    } else {
+        resultPaper = 'You lose!';
+    }
+    ">Paper</button>
+
+    <button onclick="
+    let computerMoveScissors = Math.random();
+    if (computerMoveScissors < 0.34) {
+        computerMove = 'rock';
+    } else if(computerMoveScissors <= 0.67) {
+        computerMove = 'paper';
+    } else {
+        computerMove = 'scissors';
+    }
+    console.log(computerMove);
+    let resultScissors = '';
+    if (computerMove === 'rock') {
+        resultScissors = 'You lose!';
+    } else if (computerMove === 'paper') {
+        resultScissors = 'You win!';
+    } else {
+        resultScissors = 'It\'s a tie!';
+    }
+    alert(`You chose Scissors. Computer chose ${computerMove}. ${resultScissors}`);
+    "
+    >Scissors</button>
+    <script>
+
+    </script>
+</body>
+</html>

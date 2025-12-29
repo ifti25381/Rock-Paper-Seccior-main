@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" href="fata university logo white background.png">
+    <link rel="stylesheet" href="style/rock-paper-scissor.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper Scissor game</title>
+</head>
+<body>
+    <h1>Rock Paper Scissor Game</h1>
+      <div class="allButton">  
+          <button class = "player-move-button" onclick = "playGame('rock');" ><img src="images/rock-emoji.png" alt="" class="move-icon"></button>
+            <button class = "player-move-button" onclick = "playGame('paper');"><img src="images/paper-emoji.png" alt="" class="move-icon"></button>
+            <button class = "player-move-button" onclick = "playGame('scissor');"><img src="images/scissors-emoji.png" alt="" class="move-icon"></button>
+            <button onclick ="resetScores()" class = "reset">Reset the scoure</button>
+    </div>
+    
+
+<h2 class = "move"></h2>
+<p class="result"></p>
+<div class="result-move-contanier">
+  Wins: <span class="wins">0</span> |
+  Losses: <span class="losses">0</span> |
+  Ties: <span class="ties">0</span>
+</div>.
+<p class="overall-winner"></p>
+
+
+
+
+    
+
+    <script src="Script/rock-paper-scissor.js"></script>
+</body>
+</html>
